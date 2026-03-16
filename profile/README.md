@@ -25,7 +25,7 @@ pip install properdocs
 
 > [!IMPORTANT]  
 > This will **only** install ProperDocs without any Themes.  
-> If you want to install ProperDocs alongside pre-made themes, use `properdocs[all]`.
+> If you want to install ProperDocs with themes that used to be built-in ([mkdocs](https://pypi.org/project/properdocs-theme-mkdocs/), [readthedocs](https://pypi.org/project/properdocs-theme-readthedocs/)), they need to be additionally installed.
 
 ## Community
 
